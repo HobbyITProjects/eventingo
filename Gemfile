@@ -69,4 +69,5 @@ group :test do
   gem "selenium-webdriver"
   gem "factory_bot_rails"
   gem "minitest", "~> 5" # as of december 2025, minitest 6.0 is currently bugged - Rails won't run tests
+  gem 'minitest-reporters'
 end
